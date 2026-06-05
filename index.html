@@ -1,41 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Echelon Remote Agency | Executive Support, Recruitment & Operational Solutions</title>
-
-<meta name="description" content="Echelon Remote Agency provides executive support, recruitment coordination, social media management, AI automation solutions, and operational support for businesses, professionals, and creative brands.">
-
-<meta name="keywords" content="executive support,recruitment support,virtual assistant services,operational support,social media management,AI automation,business operations support">
-
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://echelonremoteagency.company">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Echelon Remote Agency">
-<meta property="og:description" content="Premium operational support for businesses, professionals and creative brands.">
-<meta property="og:url" content="https://echelonremoteagency.company">
-<meta property="og:image" content="https://i.imgur.com/WEmDtqk.jpg">
-
-<meta name="twitter:card" content="summary_large_image">
+<title>Echelon Remote Agency</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-<script type="application/ld+json">
-{
-"@context":"https://schema.org",
-"@type":"Organization",
-"name":"Echelon Remote Agency",
-"url":"https://echelonremoteagency.company",
-"logo":"https://i.imgur.com/jVtxeVU.jpeg",
-"description":"Executive support, recruitment support, social media management, AI automation solutions and operational support."
-}
-</script>
 
 <style>
 
@@ -46,10 +21,20 @@ box-sizing:border-box;
 scroll-behavior:smooth;
 }
 
+:root{
+--bg:#071321;
+--bg2:#0d1d34;
+--gold:#d5a85e;
+--white:#ffffff;
+--text:#d6dde4;
+--glass:rgba(255,255,255,0.06);
+--border:rgba(255,255,255,0.08);
+}
+
 body{
 font-family:'Poppins',sans-serif;
-background:#071321;
-color:#fff;
+background:var(--bg);
+color:white;
 overflow-x:hidden;
 }
 
@@ -64,29 +49,29 @@ text-decoration:none;
 
 section{
 padding:110px 8%;
+position:relative;
 }
 
 .container{
-max-width:1300px;
+max-width:1350px;
 margin:auto;
 }
 
 header{
 position:fixed;
 top:0;
-left:0;
 width:100%;
 z-index:1000;
-padding:20px 5%;
-transition:.3s;
+padding:18px 5%;
+transition:.4s;
 }
 
 header.scrolled{
-background:rgba(7,19,33,.95);
-backdrop-filter:blur(14px);
+background:rgba(7,19,33,.92);
+backdrop-filter:blur(16px);
 }
 
-.navbar{
+.nav{
 display:flex;
 justify-content:space-between;
 align-items:center;
@@ -94,6 +79,7 @@ padding:18px 26px;
 border-radius:22px;
 background:rgba(255,255,255,.05);
 border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
 }
 
 .logo{
@@ -107,8 +93,8 @@ color:white;
 .logo img{
 width:55px;
 height:55px;
-object-fit:cover;
 border-radius:50%;
+object-fit:cover;
 }
 
 .nav-links{
@@ -120,24 +106,35 @@ align-items:center;
 .nav-links a{
 color:white;
 font-size:.95rem;
+font-weight:500;
 }
 
 .btn{
-display:inline-block;
-padding:15px 24px;
-border-radius:12px;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:16px 28px;
+border-radius:14px;
 font-weight:600;
 transition:.3s;
+cursor:pointer;
 }
 
 .btn-primary{
-background:#d5a85e;
+background:var(--gold);
 color:#071321;
 }
 
+.btn-primary:hover{
+transform:translateY(-4px);
+box-shadow:0 18px 40px rgba(213,168,94,.25);
+}
+
 .btn-secondary{
-border:1px solid rgba(255,255,255,.15);
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.12);
 color:white;
+backdrop-filter:blur(12px);
 }
 
 .hero{
@@ -145,70 +142,160 @@ min-height:100vh;
 display:flex;
 align-items:center;
 background:
-linear-gradient(rgba(5,12,22,.82),rgba(5,12,22,.90)),
+linear-gradient(rgba(5,12,22,.82),rgba(5,12,22,.92)),
 url('https://i.imgur.com/WEmDtqk.jpg');
 background-size:cover;
 background-position:center;
+overflow:hidden;
+}
+
+.hero-content{
+max-width:760px;
+position:relative;
+z-index:3;
 }
 
 .hero h1{
-font-size:5rem;
+font-size:5.4rem;
 line-height:1;
-max-width:900px;
-margin-bottom:30px;
+margin-bottom:24px;
+font-weight:800;
 }
 
 .hero p{
-max-width:720px;
 font-size:1.1rem;
 line-height:1.9;
-color:#d9dde2;
+color:var(--text);
 margin-bottom:35px;
+max-width:700px;
 }
 
-.button-group{
+.hero-buttons{
 display:flex;
 gap:16px;
 flex-wrap:wrap;
+margin-bottom:40px;
+}
+
+.hero-stats{
+display:flex;
+gap:22px;
+flex-wrap:wrap;
+}
+
+.hero-stat{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+padding:16px 22px;
+border-radius:18px;
+}
+
+.hero-stat h3{
+color:var(--gold);
+font-size:1.5rem;
+margin-bottom:5px;
+}
+
+.gold-glow{
+position:absolute;
+width:500px;
+height:500px;
+background:rgba(213,168,94,.12);
+border-radius:50%;
+filter:blur(120px);
+right:-100px;
+top:-100px;
 }
 
 .trust-bar{
-background:#0b1c31;
+background:#09182b;
+padding:20px 6%;
 display:grid;
 grid-template-columns:repeat(4,1fr);
-text-align:center;
+gap:12px;
 }
 
 .trust-item{
-padding:26px;
-font-weight:600;
-border-right:1px solid rgba(255,255,255,.08);
+text-align:center;
+font-size:.92rem;
+padding:16px;
+border-radius:16px;
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,255,255,.06);
 }
 
 .section-title{
-font-size:3rem;
+font-size:3.2rem;
+line-height:1.1;
 margin-bottom:20px;
 }
 
 .section-sub{
 max-width:780px;
 line-height:1.9;
-color:#d5dce3;
+color:var(--text);
 margin-bottom:60px;
+}
+
+.division-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:40px;
+}
+
+.division-card{
+background:linear-gradient(
+180deg,
+rgba(255,255,255,.06),
+rgba(255,255,255,.03)
+);
+border:1px solid rgba(255,255,255,.08);
+border-radius:32px;
+padding:50px;
+overflow:hidden;
+position:relative;
+backdrop-filter:blur(18px);
+transition:.4s;
+}
+
+.division-card:hover{
+transform:translateY(-10px);
+border-color:rgba(213,168,94,.3);
+}
+
+.division-card img{
+height:280px;
+width:100%;
+object-fit:cover;
+border-radius:24px;
+margin-bottom:25px;
+}
+
+.division-card h3{
+font-size:2rem;
+margin-bottom:15px;
+}
+
+.division-card p{
+line-height:1.9;
+color:var(--text);
+margin-bottom:25px;
 }
 
 .cards{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
 gap:30px;
 }
 
 .card{
-background:#0d1d34;
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(16px);
 border:1px solid rgba(255,255,255,.08);
-border-radius:24px;
+border-radius:28px;
 overflow:hidden;
-transition:.3s;
+transition:.4s;
 }
 
 .card:hover{
@@ -216,7 +303,7 @@ transform:translateY(-8px);
 }
 
 .card img{
-height:230px;
+height:240px;
 width:100%;
 object-fit:cover;
 }
@@ -226,29 +313,51 @@ padding:28px;
 }
 
 .card-content h3{
-margin-bottom:14px;
+margin-bottom:15px;
+font-size:1.4rem;
 }
 
 .card-content p{
-line-height:1.8;
-color:#d4dce4;
+line-height:1.9;
+color:var(--text);
+margin-bottom:22px;
 }
 
 .split{
 display:grid;
 grid-template-columns:1fr 1fr;
-gap:60px;
+gap:70px;
 align-items:center;
 }
 
-.split img{
-border-radius:24px;
+.floating-image{
+position:relative;
+}
+
+.floating-image img{
+border-radius:28px;
+box-shadow:0 30px 80px rgba(0,0,0,.35);
+}
+
+.floating-image::before{
+content:'';
+position:absolute;
+width:220px;
+height:220px;
+background:rgba(213,168,94,.12);
+border-radius:50%;
+filter:blur(70px);
+left:-50px;
+bottom:-50px;
+z-index:-1;
 }
 
 .contact-box{
-background:#0d1d34;
-padding:50px;
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
 border-radius:30px;
+padding:50px;
+backdrop-filter:blur(18px);
 }
 
 form{
@@ -259,12 +368,12 @@ margin-top:25px;
 
 input,
 textarea{
-padding:16px;
-border-radius:12px;
+background:#10233f;
 border:none;
-background:#142844;
-color:white;
+padding:18px;
+border-radius:14px;
 font-family:Poppins,sans-serif;
+color:white;
 }
 
 textarea{
@@ -273,20 +382,57 @@ resize:none;
 }
 
 footer{
-padding:60px 8%;
-text-align:center;
+padding:70px 8%;
 background:#06111d;
 border-top:1px solid rgba(255,255,255,.08);
 }
 
+.social-links{
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
 @media(max-width:900px){
+
+.hero{
+padding-top:120px;
+}
+
+.hero h1{
+font-size:3.2rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+.hero-buttons{
+flex-direction:column;
+}
+
+.hero-buttons .btn{
+width:100%;
+}
 
 .nav-links{
 display:none;
 }
 
-.hero h1{
-font-size:3rem;
+.division-grid{
+grid-template-columns:1fr;
 }
 
 .split{
@@ -294,7 +440,7 @@ grid-template-columns:1fr;
 }
 
 .trust-bar{
-grid-template-columns:1fr;
+grid-template-columns:1fr 1fr;
 }
 
 .section-title{
@@ -305,29 +451,48 @@ section{
 padding:90px 6%;
 }
 
+.card img{
+height:220px;
+}
+
+.division-card{
+padding:30px;
+}
+
+.contact-box{
+padding:30px;
+}
+
 }
 
 </style>
+
 </head>
 <body>
 <header id="header">
 
-<div class="navbar">
+<div class="nav">
 
 <a href="#home" class="logo">
-<img src="https://i.imgur.com/jVtxeVU.jpeg" alt="Echelon Remote Agency Logo">
+<img src="https://i.imgur.com/jVtxeVU.jpeg" alt="Echelon Remote Agency">
 <span>Echelon Remote Agency</span>
 </a>
 
 <div class="nav-links">
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#why">Why Echelon</a>
-<a href="#artist">Artist Division</a>
+<a href="#divisions">Divisions</a>
+<a href="#business">Business</a>
+<a href="#creative">Creative</a>
 <a href="#founder">Founder</a>
 <a href="#insights">Insights</a>
 <a href="#contact">Contact</a>
-<a href="https://calendly.com/echelonremote/30min" target="_blank" class="btn btn-primary">Book Consultation</a>
+
+<a
+href="https://calendly.com/echelonremote/30min"
+target="_blank"
+class="btn btn-primary">
+Book Consultation
+</a>
+
 </div>
 
 </div>
@@ -336,23 +501,57 @@ padding:90px 6%;
 
 <section class="hero" id="home">
 
+<div class="gold-glow"></div>
+
 <div class="container">
 
-<h1>Premium Operational Support For Businesses, Professionals & Creative Brands</h1>
+<div class="hero-content">
+
+<h1>
+Premium Operational Support Built For Modern Businesses & Creative Brands
+</h1>
 
 <p>
-Echelon Remote Agency provides executive support, recruitment coordination, social media management, AI automation solutions, and operational systems designed to help organizations scale with confidence and clarity.
+Echelon Remote Agency provides executive support, recruitment coordination, social media management, AI automation solutions, and creative operations support designed to help organizations grow with confidence, structure, and professionalism.
 </p>
 
-<div class="button-group">
+<div class="hero-buttons">
 
-<a href="https://calendly.com/echelonremote/30min" target="_blank" class="btn btn-primary">
+<a href="#business" class="btn btn-primary">
+Business Operations
+</a>
+
+<a href="#creative" class="btn btn-secondary">
+Creative Operations
+</a>
+
+<a
+href="https://calendly.com/echelonremote/30min"
+target="_blank"
+class="btn btn-secondary">
 Book Consultation
 </a>
 
-<a href="#services" class="btn btn-secondary">
-Explore Services
-</a>
+</div>
+
+<div class="hero-stats">
+
+<div class="hero-stat">
+<h3>7+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="hero-stat">
+<h3>100+</h3>
+<p>Professionals Supported</p>
+</div>
+
+<div class="hero-stat">
+<h3>Global</h3>
+<p>Support Coverage</p>
+</div>
+
+</div>
 
 </div>
 
@@ -363,64 +562,119 @@ Explore Services
 <section class="trust-bar">
 
 <div class="trust-item">
-Global Support Coverage
+Global Support
 </div>
 
 <div class="trust-item">
-Flexible Time Zones
+Flexible Coverage
 </div>
 
 <div class="trust-item">
-Managed Operational Support
+Managed Support
 </div>
 
 <div class="trust-item">
-Scalable Business Solutions
+Scalable Solutions
 </div>
 
 </section>
 
-<section id="about">
+<section id="divisions">
 
 <div class="container">
 
 <h2 class="section-title">
-Operational Support Built Around Structure, Consistency & Growth
+Choose Your Division
 </h2>
 
 <p class="section-sub">
-Echelon Remote Agency helps businesses, entrepreneurs, professionals, and creative brands strengthen operations through structured support systems, recruitment coordination, workflow optimization, and dependable operational management. We focus on helping clients remain organized, responsive, and growth-focused.
+Echelon Remote Agency operates through two specialized divisions designed to serve growing businesses and creative professionals with structured support, operational coordination, and scalable solutions.
 </p>
 
+<div class="division-grid">
+
+<div class="division-card">
+
+<img
+src="https://i.imgur.com/kgyXS0H.jpg"
+alt="Business Operations Division">
+
+<h3>
+Business Operations Division
+</h3>
+
+<p>
+Operational support solutions for businesses, entrepreneurs, agencies, and professional organizations seeking structure, efficiency, and dependable administrative coordination.
+</p>
+
+<a href="#business" class="btn btn-primary">
+Explore Business Division
+</a>
+
+</div>
+
+<div class="division-card">
+
+<img
+src="https://i.imgur.com/L4ePJoy.jpg"
+alt="Creative Operations Division">
+
+<h3>
+Creative Operations Division
+</h3>
+
+<p>
+Specialized operational support for artists, creators, influencers, public figures, and creative brands requiring professional behind-the-scenes management and coordination.
+</p>
+
+<a href="#creative" class="btn btn-primary">
+Explore Creative Division
+</a>
+
+</div>
+
+</div>
+
 </div>
 
 </section>
 
-<section id="services">
+<section id="business">
 
 <div class="container">
 
 <h2 class="section-title">
-Our Service Divisions
+Business Operations Division
 </h2>
 
 <p class="section-sub">
-Specialized support solutions designed to improve efficiency, communication, organization, and operational performance.
+Helping businesses strengthen operations through executive support, recruitment coordination, social media management, and automation solutions designed for sustainable growth.
 </p>
 
 <div class="cards">
 
 <div class="card">
 
-<img src="https://i.imgur.com/Tvh4vZ5.jpg" alt="Executive Support">
+<img
+src="https://i.imgur.com/Tvh4vZ5.jpg"
+alt="Executive Support">
 
 <div class="card-content">
 
-<h3>Executive Support Division</h3>
+<h3>
+Executive Support Division
+</h3>
 
 <p>
-Calendar management, inbox management, scheduling coordination, travel planning, executive administration, reporting support, and productivity assistance designed for busy leaders.
+Free leadership teams from administrative bottlenecks through calendar management, inbox coordination, scheduling oversight, meeting preparation, executive administration, reporting support, and workflow management.
 </p>
+
+<a
+href="https://calendly.com/echelonremote/30min"
+target="_blank"
+class="btn btn-primary">
+Learn More
+</a>
 
 </div>
 
@@ -428,15 +682,26 @@ Calendar management, inbox management, scheduling coordination, travel planning,
 
 <div class="card">
 
-<img src="https://i.imgur.com/Q3RQVL4.jpg" alt="Recruitment Support">
+<img
+src="https://i.imgur.com/xLEIRu2.jpg"
+alt="Recruitment Support">
 
 <div class="card-content">
 
-<h3>Recruitment Support Division</h3>
+<h3>
+Recruitment Support Division
+</h3>
 
 <p>
-Candidate sourcing support, interview coordination, applicant management, onboarding assistance, recruitment administration, and hiring workflow support.
+Streamline your hiring process through candidate coordination, interview scheduling, applicant tracking support, onboarding administration, and recruitment workflow management.
 </p>
+
+<a
+href="https://calendly.com/echelonremote/30min"
+target="_blank"
+class="btn btn-primary">
+Learn More
+</a>
 
 </div>
 
@@ -444,15 +709,26 @@ Candidate sourcing support, interview coordination, applicant management, onboar
 
 <div class="card">
 
-<img src="https://i.imgur.com/xLEIRu2.jpg" alt="Social Media Management">
+<img
+src="https://i.imgur.com/Q3RQVL4.jpg"
+alt="Social Media Management">
 
 <div class="card-content">
 
-<h3>Social Media Management</h3>
+<h3>
+Social Media Management
+</h3>
 
 <p>
-Content scheduling, social media coordination, engagement support, platform management, content planning, and brand consistency across digital channels.
+Maintain a consistent digital presence through content scheduling, content planning, engagement support, platform management, and brand communication coordination.
 </p>
+
+<a
+href="https://calendly.com/echelonremote/30min"
+target="_blank"
+class="btn btn-primary">
+Learn More
+</a>
 
 </div>
 
@@ -460,15 +736,26 @@ Content scheduling, social media coordination, engagement support, platform mana
 
 <div class="card">
 
-<img src="https://i.imgur.com/Fl6Txnu.jpg" alt="AI Automation">
+<img
+src="https://i.imgur.com/Fl6Txnu.jpg"
+alt="AI Automation Solutions">
 
 <div class="card-content">
 
-<h3>AI & Automation Solutions</h3>
+<h3>
+AI & Automation Solutions
+</h3>
 
 <p>
-Workflow automation, operational systems, AI implementation support, process optimization, and scalable business solutions designed for modern organizations.
+Improve operational efficiency through automation workflows, AI implementation support, process optimization, operational systems design, and scalable business solutions.
 </p>
+
+<a
+href="https://calendly.com/echelonremote/30min"
+target="_blank"
+class="btn btn-primary">
+Learn More
+</a>
 
 </div>
 
@@ -479,28 +766,48 @@ Workflow automation, operational systems, AI implementation support, process opt
 </div>
 
 </section>
-
-<section id="why">
+<section id="creative">
 
 <div class="container">
 
-<div class="split">
-
-<div>
-
 <h2 class="section-title">
-Why Businesses Choose Echelon
+Creative Operations Division
 </h2>
 
 <p class="section-sub">
-Our managed support model provides businesses with dependable operational assistance without the complexity of building large internal teams. We focus on consistency, professionalism, accountability, and long-term operational success.
+Built specifically for artists, creators, influencers, public figures, and creative brands that need professional operational support behind the scenes while staying focused on creating, performing, and growing their audience.
 </p>
+
+<div class="split">
+
+<div class="floating-image">
+
+<img
+src="https://i.imgur.com/L4ePJoy.jpg"
+alt="Creative Operations">
 
 </div>
 
 <div>
 
-<img src="https://i.imgur.com/kgyXS0H.jpg" alt="Why Echelon">
+<h3 style="font-size:2rem;margin-bottom:20px;">
+Professional Support For Creative Professionals
+</h3>
+
+<p style="line-height:1.9;color:#d6dde4;margin-bottom:20px;">
+Managing a creative brand requires more than talent. Successful artists and creators often need structured operational systems to support bookings, partnerships, communications, scheduling, and business administration.
+</p>
+
+<p style="line-height:1.9;color:#d6dde4;margin-bottom:30px;">
+Echelon Remote Agency helps creative professionals remain organized, responsive, and prepared while reducing administrative burdens that can distract from creative work.
+</p>
+
+<a
+href="https://calendly.com/echelonremote/30min"
+target="_blank"
+class="btn btn-primary">
+Creative Operations Consultation
+</a>
 
 </div>
 
@@ -514,56 +821,69 @@ Our managed support model provides businesses with dependable operational assist
 
 <div class="container">
 
-<div class="split">
+<div class="cards">
 
-<div>
+<div class="card">
 
-<img src="https://i.imgur.com/HDVAHVa.jpg" alt="Global Support">
+<div class="card-content">
 
-</div>
+<h3>
+Artist Support
+</h3>
 
-<div>
-
-<h2 class="section-title">
-Global Support Without Time Zone Limitations
-</h2>
-
-<p class="section-sub">
-Our support model allows organizations to access operational assistance across different regions and time zones, creating greater flexibility, responsiveness, and scalability for growing businesses.
+<p>
+Booking coordination, appearance scheduling, communication management, sponsorship support, administrative assistance, and operational organization designed for performing artists.
 </p>
 
 </div>
 
 </div>
 
-</div>
+<div class="card">
 
-</section>
-<section id="artist">
+<div class="card-content">
 
-<div class="container">
+<h3>
+Creator Support
+</h3>
 
-<div class="split">
-
-<div>
-
-<img src="https://i.imgur.com/L4ePJoy.jpg" alt="Artist and Creative Operations">
-
-</div>
-
-<div>
-
-<h2 class="section-title">
-Artist & Creative Operations Division
-</h2>
-
-<p class="section-sub">
-Creative professionals often require reliable operational support behind the scenes. Our Artist & Creative Operations Division helps musicians, creators, influencers, public figures, and creative entrepreneurs stay organized while focusing on their craft.
+<p>
+Content planning assistance, workflow organization, partnership coordination, administrative support, and operational systems that help creators remain consistent and productive.
 </p>
 
-<p class="section-sub">
-Services include booking coordination, calendar management, sponsor communication, email support, content scheduling assistance, administrative support, workflow organization, and operational systems designed specifically for creative brands.
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>
+Influencer Support
+</h3>
+
+<p>
+Campaign tracking, partnership communication, scheduling assistance, brand coordination, and operational support designed to improve responsiveness and organization.
 </p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>
+Public Figure Support
+</h3>
+
+<p>
+Professional administrative support, appearance coordination, stakeholder communication, calendar management, and operational oversight for public-facing professionals.
+</p>
+
+</div>
 
 </div>
 
@@ -579,29 +899,41 @@ Services include booking coordination, calendar management, sponsor communicatio
 
 <div class="split">
 
-<div>
+<div class="floating-image">
 
-<img src="https://i.imgur.com/pGW52vi.jpg" alt="Masheica Thomas">
+<img
+src="https://i.imgur.com/pGW52vi.jpg"
+alt="Masheica Thomas">
 
 </div>
 
 <div>
 
 <h2 class="section-title">
-Meet The Founder
+The Vision Behind Echelon Remote Agency
 </h2>
 
 <p class="section-sub">
-Masheica Thomas founded Echelon Remote Agency with a vision to help businesses, professionals, and creative brands operate more efficiently through structured support systems and dependable operational solutions.
+Founded by Masheica Thomas, Echelon Remote Agency was created to provide businesses, professionals, and creative brands with structured operational support that improves efficiency, consistency, and long-term growth.
 </p>
 
-<p class="section-sub">
-Her focus is centered on creating operational clarity, improving communication workflows, strengthening business processes, and helping organizations build scalable support structures that support long-term growth.
+<p style="line-height:1.9;color:#d6dde4;margin-bottom:20px;">
+The agency's mission is centered on helping clients strengthen operational systems, improve communication workflows, and build dependable support structures that allow leadership teams and creative professionals to focus on their highest-value activities.
 </p>
 
-</div>
+<p style="line-height:1.9;color:#d6dde4;">
+Through a commitment to professionalism, accountability, and service excellence, Echelon Remote Agency continues to support clients seeking operational clarity and sustainable growth.
+</p>
 
-</div>
+<div class="social-links">
+
+<a href="https://www.linkedin.com/company/echelon-remote/" target="_blank" class="btn btn-secondary">
+LinkedIn
+</a>
+
+<a href="https://www.facebook.com/echelonremote/" target="_blank" class="btn btn-secondary">
+Facebook
+</a>
 
 </div>
 
@@ -616,14 +948,16 @@ Insights & Resources
 </h2>
 
 <p class="section-sub">
-Practical insights designed to help businesses improve productivity, strengthen operations, and support sustainable growth.
+Educational resources and operational insights designed to help businesses and creative professionals improve productivity, organization, and growth.
 </p>
 
 <div class="cards">
 
 <div class="card">
 
-<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop" alt="Business Operations">
+<img
+src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop"
+alt="Operations Systems">
 
 <div class="card-content">
 
@@ -632,11 +966,11 @@ Why Operational Systems Matter For Growing Businesses
 </h3>
 
 <p>
-Discover how structured systems improve communication, accountability, efficiency, and business scalability.
+Discover how structured operational systems improve efficiency, communication, accountability, and long-term scalability.
 </p>
 
 <a href="#" class="btn btn-primary">
-Read More
+Read Article
 </a>
 
 </div>
@@ -645,7 +979,9 @@ Read More
 
 <div class="card">
 
-<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" alt="Executive Productivity">
+<img
+src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+alt="Executive Support">
 
 <div class="card-content">
 
@@ -654,11 +990,11 @@ How Executive Support Improves Productivity
 </h3>
 
 <p>
-Learn how effective support systems help leaders focus on strategic priorities and growth.
+Explore how professional executive support helps leadership teams focus on strategy, decision-making, and growth.
 </p>
 
 <a href="#" class="btn btn-primary">
-Read More
+Read Article
 </a>
 
 </div>
@@ -667,7 +1003,9 @@ Read More
 
 <div class="card">
 
-<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop" alt="Business Growth">
+<img
+src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop"
+alt="Business Operations">
 
 <div class="card-content">
 
@@ -676,11 +1014,11 @@ The Hidden Cost Of Disorganized Operations
 </h3>
 
 <p>
-Explore the operational challenges that prevent businesses from reaching their full potential.
+Learn how operational inefficiencies impact productivity, profitability, client experience, and business growth.
 </p>
 
 <a href="#" class="btn btn-primary">
-Read More
+Read Article
 </a>
 
 </div>
@@ -692,7 +1030,6 @@ Read More
 </div>
 
 </section>
-
 <section id="faq">
 
 <div class="container">
@@ -701,33 +1038,45 @@ Read More
 Frequently Asked Questions
 </h2>
 
+<p class="section-sub">
+Answers to some of the most common questions about our services and support model.
+</p>
+
 <div class="cards">
 
 <div class="card">
 <div class="card-content">
 <h3>Do you work with international clients?</h3>
-<p>Yes. We support businesses and professionals across multiple countries and time zones.</p>
+<p>
+Yes. Echelon Remote Agency provides support to businesses, professionals, and creative brands across multiple countries and time zones.
+</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>Can support be customized?</h3>
+<p>
+Absolutely. Every client engagement begins with understanding your needs and recommending a support structure aligned with your goals.
+</p>
 </div>
 </div>
 
 <div class="card">
 <div class="card-content">
 <h3>Do you support creative professionals?</h3>
-<p>Yes. Our Artist & Creative Operations Division is specifically designed to support creators, artists, and creative brands.</p>
+<p>
+Yes. Our Creative Operations Division supports artists, creators, influencers, public figures, and creative brands.
+</p>
 </div>
 </div>
 
 <div class="card">
 <div class="card-content">
-<h3>How does the consultation process work?</h3>
-<p>We discuss your operational needs, identify opportunities for support, and recommend the most suitable solution.</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<h3>What industries do you support?</h3>
-<p>We work with businesses, entrepreneurs, agencies, professionals, and creative brands across multiple sectors.</p>
+<h3>How do we get started?</h3>
+<p>
+Simply schedule a consultation to discuss your needs and determine the most appropriate support solution.
+</p>
 </div>
 </div>
 
@@ -736,19 +1085,35 @@ Frequently Asked Questions
 </div>
 
 </section>
+
 <section id="contact">
 
 <div class="container">
 
 <h2 class="section-title">
-Ready To Work With Us?
+Let's Start The Conversation
 </h2>
 
 <p class="section-sub">
-Schedule a consultation or send us a message to learn how Echelon Remote Agency can support your business, team, or creative brand.
+Tell us about your business, organization, or creative brand and we'll explore how Echelon Remote Agency can support your goals.
 </p>
 
 <div class="contact-box">
+
+<div style="margin-bottom:35px;">
+
+<h3 style="margin-bottom:12px;">
+Contact Information
+</h3>
+
+<p style="color:#d6dde4;">
+Email:
+<a href="mailto:info@echelonremoteagency.company" style="color:#d5a85e;">
+info@echelonremoteagency.company
+</a>
+</p>
+
+</div>
 
 <form>
 
@@ -767,27 +1132,16 @@ type="text"
 placeholder="Company / Brand Name">
 
 <textarea
-placeholder="Tell us about your support needs">
+placeholder="Tell us about your operational support needs">
 </textarea>
 
 <button
 type="submit"
 class="btn btn-primary">
-Send Inquiry
+Send Message
 </button>
 
 </form>
-
-<div style="margin-top:30px;">
-
-<a
-href="https://calendly.com/echelonremote/30min"
-target="_blank"
-class="btn btn-primary">
-Book A Consultation
-</a>
-
-</div>
 
 </div>
 
@@ -799,33 +1153,58 @@ Book A Consultation
 
 <div class="container">
 
+<div style="text-align:center;">
+
 <img
 src="https://i.imgur.com/jVtxeVU.jpeg"
 alt="Echelon Remote Agency"
-style="width:80px;height:80px;border-radius:50%;margin:0 auto 20px;">
+style="
+width:90px;
+height:90px;
+border-radius:50%;
+margin:0 auto 20px;
+object-fit:cover;
+">
 
-<h3 style="margin-bottom:15px;">
+<h2 style="margin-bottom:12px;">
 Echelon Remote Agency
-</h3>
+</h2>
 
-<p style="max-width:700px;margin:0 auto 25px;line-height:1.8;color:#cfd7df;">
-Executive Support • Recruitment Support • Social Media Management • AI Automation Solutions • Artist & Creative Operations
+<p style="
+max-width:800px;
+margin:0 auto 25px;
+line-height:1.9;
+color:#d6dde4;
+">
+Executive Support • Recruitment Support • Social Media Management • AI Automation Solutions • Creative Operations Support
 </p>
 
-<div style="display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-bottom:25px;">
+<div class="social-links" style="justify-content:center;">
 
-<a href="#home" style="color:white;">Home</a>
-<a href="#services" style="color:white;">Services</a>
-<a href="#artist" style="color:white;">Artist Division</a>
-<a href="#founder" style="color:white;">Founder</a>
-<a href="#insights" style="color:white;">Insights</a>
-<a href="#contact" style="color:white;">Contact</a>
+<a href="#" class="btn btn-secondary">
+LinkedIn
+</a>
+
+<a href="#" class="btn btn-secondary">
+Facebook
+</a>
+
+<a
+href="mailto:info@echelonremoteagency.company"
+class="btn btn-secondary">
+Email Us
+</a>
 
 </div>
 
-<p style="color:#9ba9b8;">
+<p style="
+margin-top:35px;
+color:#9fb0c2;
+">
 © 2026 Echelon Remote Agency. All Rights Reserved.
 </p>
+
+</div>
 
 </div>
 
@@ -833,11 +1212,11 @@ Executive Support • Recruitment Support • Social Media Management • AI Aut
 
 <script>
 
-window.addEventListener('scroll', function(){
+window.addEventListener('scroll',()=>{
 
-const header = document.getElementById('header');
+const header=document.getElementById('header');
 
-if(window.scrollY > 50){
+if(window.scrollY>50){
 header.classList.add('scrolled');
 }else{
 header.classList.remove('scrolled');
@@ -845,39 +1224,24 @@ header.classList.remove('scrolled');
 
 });
 
-</script>
+const observer=new IntersectionObserver(entries=>{
 
-<script type="application/ld+json">
-{
-"@context":"https://schema.org",
-"@type":"FAQPage",
-"mainEntity":[
-{
-"@type":"Question",
-"name":"Do you work with international clients?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Yes. Echelon Remote Agency supports businesses and professionals across multiple countries and time zones."
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add('show');
 }
-},
-{
-"@type":"Question",
-"name":"Do you support creative professionals?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Yes. Our Artist and Creative Operations Division is designed specifically for creators, artists and creative brands."
-}
-},
-{
-"@type":"Question",
-"name":"How does the consultation process work?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"We discuss your needs, evaluate support requirements and recommend suitable solutions."
-}
-}
-]
-}
+
+});
+
+},{threshold:.15});
+
+document.querySelectorAll('.card,.division-card,.split,.section-title,.section-sub')
+.forEach(el=>{
+el.classList.add('fade');
+observer.observe(el);
+});
+
 </script>
 
 </body>
